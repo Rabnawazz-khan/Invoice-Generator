@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invoice Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧾 Invoice Generator</h1>
+
+    <div class="invoice-info">
+      <input type="text" id="clientName" placeholder="Client Name" />
+      <input type="text" id="invoiceNumber" placeholder="Invoice #" />
+      <input type="date" id="invoiceDate" />
+    </div>
+
+    <table id="invoiceTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="invoiceBody"></tbody>
+    </table>
+
+    <div class="add-item">
+      <input type="text" id="itemName" placeholder="Item name" />
+      <input type="number" id="itemQty" placeholder="Qty" />
+      <input type="number" id="itemPrice" placeholder="Price" />
+      <button id="addItemBtn">Add Item</button>
+    </div>
+
+    <h2 id="grandTotal">Grand Total: $0</h2>
+
+    <div class="buttons">
+      <button id="downloadBtn">Download PDF</button>
+      <button id="clearBtn">Clear All</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
